@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Build TWRP 5.1 using Action-TWRP-Builder
-        uses: azwhikaru/Action-TWRP-Builder@main
+        uses: rokibhasansagar/twrp-builder@main
         with:
           MANIFEST_URL: https://github.com/minimal-manifest-twrp/platform_manifest_twrp_omni.git
           MANIFEST_BRANCH: twrp-5.1
